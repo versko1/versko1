@@ -1,22 +1,19 @@
 # SHAURYALOK UPADHYAY
 
-![Engineering portfolio banner](header.svg)
+![SHAURYALOK UPADHYAY — Applied AI and software engineering](header.svg)
 
-I work on full-stack web apps and AI agents at Absurd Technologies. I’m studying computer science and engineering, and I build personal projects to understand what happens between a working demo and a tool someone can use.
+I build **AI agents** at Absurd Technologies and am building **AI2U**, a company focused on custom AI tools for business workflows. I’m most interested in the parts that make an AI tool dependable: finding the right source, testing its answers, and knowing when to leave a decision to a person.
 
-[Engineering portfolio](https://versko1.github.io/) · [Open Evidence Desk](https://versko1.github.io/evidence-desk/)
+[Engineering portfolio](https://versko1.github.io/) · [Try Evidence Desk](https://versko1.github.io/evidence-desk/)
 
-## Selected work
+## AI engineering
 
-- **[Evidence Desk](https://github.com/versko1/evidence-desk)** searches policy documents as of a specific date. It returns an exact quote and citation, or refuses when the sample handbook doesn’t support an answer. The repo includes a local Python/SQLite CLI, a browser edition, and both test suites.
-- **[Portfolio site](https://github.com/versko1/versko1.github.io)** is a static GitHub Pages site with project notes and interactive examples.
+- **AI agents and workflow automation.** I build AI agents as part of my work at Absurd Technologies. At AI2U, I’m developing custom solutions for workflows such as quote intake, service reporting, and document review.
+- **Retrieval and evaluation.** [Evidence Desk](https://github.com/versko1/evidence-desk) is a local policy search tool. It selects the policy version in force on a given date, returns an exact citation, and refuses unsupported questions. It has a Python/SQLite CLI and a browser edition. The included synthetic evaluation checks dated citations and refusals.
+- **Software behind the AI.** I work with Python and JavaScript, and build the web app around the AI with React, Node.js, Express and MongoDB. I’m studying computer science and engineering, including applied machine learning and large language models.
 
-## Tech stack
+## Leadership and writing
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+Led a four-person team to first place at a Delhi hackathon. Author of *The Question That Refuses Every Answer*.
 
-## Away from the keyboard
-
-I’m learning to produce house music.
-
-<!-- Profile template and badges generated with GPRM: https://gprm.itsvg.in/ -->
+<!-- Initial profile layout generated with GPRM: https://gprm.itsvg.in/ -->
