@@ -12,8 +12,8 @@ I build **AI agents** at Absurd Technologies and am building **AI2U**, a company
 - **Retrieval and evaluation.** [Evidence Desk](https://github.com/versko1/evidence-desk) is a local policy search tool. It selects the policy version in force on a given date, returns an exact citation, and refuses unsupported questions. It has a Python/SQLite CLI and a browser edition. The included synthetic evaluation checks dated citations and refusals.
 - **Software behind the AI.** I work with Python and JavaScript, and build the web app around the AI with React, Node.js, Express and MongoDB. I’m studying computer science and engineering, including applied machine learning and large language models.
 
-## Leadership and writing
+## Writing
 
-Led a four-person team to first place at a Delhi hackathon. Author of *The Question That Refuses Every Answer*.
+Author of *The Question That Refuses Every Answer*.
 
 <!-- Initial profile layout generated with GPRM: https://gprm.itsvg.in/ -->
