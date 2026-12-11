@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-label="SHAURYALOK UPADHYAY, Software developer, full-stack and applied AI">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102018"/><stop offset="1" stop-color="#1d3527"/></linearGradient>
+    <pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#72937e" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1078" height="248" rx="22" fill="url(#bg)" stroke="#607968" stroke-width="2"/>
+  <path d="M732 3h321a24 24 0 0 1 24 24v196a24 24 0 0 1-24 24H732Z" fill="url(#grid)"/>
+  <circle cx="909" cy="125" r="81" fill="none" stroke="#a6cfa1" stroke-width="2"/>
+  <circle cx="909" cy="125" r="65" fill="none" stroke="#789a78"/>
+  <path d="M858 125h102m-51-51v102" stroke="#a6cfa1" stroke-opacity=".45"/>
+  <rect x="900" y="116" width="18" height="18" rx="2" transform="rotate(45 909 125)" fill="#c9ef9e"/>
+  <text x="52" y="70" fill="#b6e991" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+  <text x="49" y="137" fill="#f0f7ed" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">SHAURYALOK UPADHYAY</text>
+  <text x="52" y="181" fill="#c0d3c5" font-family="Arial, sans-serif" font-size="23">Software developer · Full-stack and applied AI</text>
+</svg>
