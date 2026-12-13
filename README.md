@@ -1,10 +1,10 @@
 # SHAURYALOK UPADHYAY
 
-![Shauryalok Upadhyay — AI agents · Retrieval · Workflow automation · Full-stack developer](header.svg)
+![Shauryalok Upadhyay — AI agents · Retrieval · Workflow automation · Full-stack developer](github-profile-banner.svg)
 
 I build **AI agents** at Absurd Technologies and am building **AI2U**, a company focused on custom AI tools for business workflows. I’m most interested in the parts that make an AI tool dependable: finding the right source, testing its answers, and knowing when to leave a decision to a person.
 
-[Engineering portfolio](https://versko1.github.io/) · [Try Evidence Desk](https://versko1.github.io/evidence-desk/)
+[Portfolio](https://versko1.github.io/) · [Try Evidence Desk](https://versko1.github.io/evidence-desk/)
 
 ## AI engineering
 
