@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-label="SHAURYALOK UPADHYAY — Applied AI and software engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-label="Shauryalok Upadhyay — AI agents · Retrieval · Workflow automation · Full-stack developer">
   <rect x="1" y="1" width="1078" height="248" rx="13" fill="#000000" stroke="#3c3c3c" stroke-width="2"/>
-  <path d="M49 68h40M49 70h23" stroke="#98b9ff" stroke-width="2"/>
-  <text x="103" y="76" fill="#a9c4ff" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3">AI ENGINEERING PORTFOLIO</text>
-  <text x="48" y="139" fill="#f4f1ed" font-family="Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-1">SHAURYALOK UPADHYAY</text>
-  <text x="51" y="179" fill="#c4c1bc" font-family="Arial, sans-serif" font-size="23">AI agents · Retrieval · Workflow automation</text>
+  <text x="48" y="119" fill="#f4f1ed" font-family="Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-1">SHAURYALOK UPADHYAY</text>
+  <text x="51" y="163" fill="#c4c1bc" font-family="Arial, sans-serif" font-size="21">AI agents · Retrieval · Workflow automation · Full-stack developer</text>
   <path d="M823 59h173v132H823zM843 82h129M843 103h80M843 125h111M843 146h67M843 167h101" fill="none" stroke="#506789" stroke-width="2"/>
   <circle cx="996" cy="65" r="7" fill="#a9c4ff"/>
 </svg>
+
